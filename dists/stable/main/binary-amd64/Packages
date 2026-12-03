@@ -220,26 +220,6 @@ Description: Elan 04f3:0c4b fingerprint driver for fprintd (ThinkPad E14/E15 Gen
  proprietary TOD driver from download.lenovo.com and checks its sha256.
 
 Package: streamsnap
-Version: 1.0.33
-Architecture: amd64
-Maintainer: StreamSnap Team <contact@streamsnap.app>
-Installed-Size: 258612
-Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
-Recommends: libappindicator3-1
-Filename: pool/streamsnap_1.0.33_amd64.deb
-Size: 84578608
-MD5sum: 1906ea2f5676df107166ff8df078c8b2
-SHA1: d4655230925027019fddd29a9bcc633a7f1f2ca6
-SHA256: ef8e1b3babf7af9d1a1cb0feb729acc9342298c314aaef8698bba73a54624e00
-Section: default
-Priority: optional
-Homepage: https://github.com/lef-adhoc/streamsnap
-Description: Professional screen recording application
-  StreamSnap is a professional screen recording application built with Electron, featuring Google Drive integration and advanced recording capabilities.
-License: MIT
-Vendor: StreamSnap Team
-
-Package: streamsnap
 Version: 1.0.34
 Architecture: amd64
 Maintainer: StreamSnap Team <contact@streamsnap.app>
@@ -291,6 +271,26 @@ Size: 84581372
 MD5sum: 7f803c73696894a53ae2c1c61ec7b829
 SHA1: b191934184dbf9cb0a6683bb92ddb35e57e8b9b7
 SHA256: 1c41f392aefe06e456957cede83ffdf56e13696960ed0a633d40ecc2632205ff
+Section: default
+Priority: optional
+Homepage: https://github.com/lef-adhoc/streamsnap
+Description: Professional screen recording application
+  StreamSnap is a professional screen recording application built with Electron, featuring Google Drive integration and advanced recording capabilities.
+License: MIT
+Vendor: StreamSnap Team
+
+Package: streamsnap
+Version: 1.0.37
+Architecture: amd64
+Maintainer: StreamSnap Team <contact@streamsnap.app>
+Installed-Size: 258621
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: pool/streamsnap_1.0.37_amd64.deb
+Size: 84581612
+MD5sum: 963340bd8f7c8487a6d6dea166884c92
+SHA1: c9decdf6bb03ad92ad3e36ab482976eb496277be
+SHA256: a1df6c738b8414880133a0017e95242405acf9b7f85c7fcaaa620779533d5494
 Section: default
 Priority: optional
 Homepage: https://github.com/lef-adhoc/streamsnap
