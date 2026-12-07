@@ -63,23 +63,6 @@ Description: Automagic CLI for adhoc teamates.
  This release includes a set of scripts and tools to simplify the workflow.
 
 Package: devcli
-Version: 0.2.1
-Architecture: all
-Maintainer: Devops Team <devops@adhoc.inc>
-Installed-Size: 2000
-Depends: bash (>= 5.0), kubectl, google-cloud-cli, google-cloud-cli-gke-gcloud-auth-plugin, jq, bsdextrautils, python3 (>= 3.10)
-Filename: pool/devcli_0.2.1_all.deb
-Size: 741686
-MD5sum: 012a70660038445ac07c07b3f5458890
-SHA1: 589d88ca252e97156c0ebc6e0cfe286786c98da4
-SHA256: 7f383853bbaea59d3bf82c07b97ed461319309e9972621111befa2e76115dc4c
-Homepage: https://www.adhoc.inc
-Description: Automagic CLI (r2) para la infraestructura cloud de Adhoc.
- Provee el comando r2, que opera los deploys de Odoo en los clusters GKE de
- Adhoc (logs, bash, pg_activity, análisis de logs, redeploy), más
- odooJsonLogFmt para formatear los logs JSON de Odoo.
-
-Package: devcli
 Version: 0.2.2
 Architecture: all
 Maintainer: Devops Team <devops@adhoc.inc>
@@ -124,6 +107,23 @@ Size: 743952
 MD5sum: e4d61f32257478204bf399fb6eda77b1
 SHA1: 9094575d1168e841e69c2b3379809028b9749f63
 SHA256: a2798206fd915200aa423039a220f4c8495569ac567d5250a40f7e40229444db
+Homepage: https://www.adhoc.inc
+Description: Automagic CLI (r2) para la infraestructura cloud de Adhoc.
+ Provee el comando r2, que opera los deploys de Odoo en los clusters GKE de
+ Adhoc (logs, bash, pg_activity, análisis de logs, redeploy), más
+ odooJsonLogFmt para formatear los logs JSON de Odoo.
+
+Package: devcli
+Version: 0.2.5
+Architecture: all
+Maintainer: Devops Team <devops@adhoc.inc>
+Installed-Size: 2000
+Depends: bash (>= 5.0), kubectl, google-cloud-cli, google-cloud-cli-gke-gcloud-auth-plugin, jq, bsdextrautils, python3 (>= 3.10)
+Filename: pool/devcli_0.2.5_all.deb
+Size: 744202
+MD5sum: 2fc03e7c8f32383059ff2259255260d8
+SHA1: 86483dbaf9267c96061a93a55bdfdb2ce83a088c
+SHA256: 19e54fb32bc986c74812ab701a68fda7d88c8ec268ae759e0b6c0d9cf0499642
 Homepage: https://www.adhoc.inc
 Description: Automagic CLI (r2) para la infraestructura cloud de Adhoc.
  Provee el comando r2, que opera los deploys de Odoo en los clusters GKE de
