@@ -1,51 +1,51 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Mon, 07 Dec 2026 15:24:32 +0000
+Date: Mon, 07 Dec 2026 15:25:18 +0000
 Suite: stable
 MD5Sum:
- 9c5ffcbcbad50e7fef66ed5febff9b0c               52 Release
+ c293dcdb4dc1d1f915df9dbb0a3b94e1               52 Release
  e62ec2d65604bc1730ca29e1baae81b0             7758 main/binary-all/Packages
- c3385157ad6338d42b81fb74f548f995             2019 main/binary-all/Packages.gz
+ f001e68fece9d5889cb4655c2260ee8a             2019 main/binary-all/Packages.gz
  119e960c2578cd69cf2c722889c814e4            12071 main/binary-amd64/Packages
- e64bc0828cdb08e588f938a457a218eb             3228 main/binary-amd64/Packages.gz
+ 214375638f02f3d02df6bd0e91ec35da             3228 main/binary-amd64/Packages.gz
  e62ec2d65604bc1730ca29e1baae81b0             7758 main/binary-i386/Packages
- 6383637e9064e985703302b51f3ed91a             2019 main/binary-i386/Packages.gz
+ 983a140273245a4d055d58f34ec49bab             2019 main/binary-i386/Packages.gz
 SHA1:
- 441768392bf78ed8ca2145fc70a1fb34bf140993               52 Release
+ a2fe9edb41cb8b018b2fcc18192e0d8c4faa269a               52 Release
  d4bf975c548cb14bd6314725807e733d2a880f5f             7758 main/binary-all/Packages
- a914d9ca65198e23204a9068eefacc1943217aab             2019 main/binary-all/Packages.gz
+ c763d23f6d03d7c90ac3282cfe98e592212ac477             2019 main/binary-all/Packages.gz
  b9e34c27805901f88e3a3407a24523037863a3fb            12071 main/binary-amd64/Packages
- d4c5c04c08cfb4b2c0261df1b6633bb5681c146a             3228 main/binary-amd64/Packages.gz
+ 371678328bc3ecaf1c8014ccc912a8e6f5adf3dc             3228 main/binary-amd64/Packages.gz
  d4bf975c548cb14bd6314725807e733d2a880f5f             7758 main/binary-i386/Packages
- 5bd16f8c992b111fbfc209241078aefe8ea7c691             2019 main/binary-i386/Packages.gz
+ aba1dbab117b68ea40b841bbc043c4e1c9185e43             2019 main/binary-i386/Packages.gz
 SHA256:
- 80e1c6cf35cef9b26303d339796311f27b17def538c28f3477a8fa87cc16c023               52 Release
+ 2adf03876a6c3de83eba66dee2757594a5ed46048c832ed498438367e3f81837               52 Release
  fc42a99bc2c3187071c5157b775ea07e7d664b7109bbcac3ec3aa833fec1b03d             7758 main/binary-all/Packages
- 508f78c6bb5ed7bd7895dfd1ff8524de896d8614dede97efa1b5839fad319cd6             2019 main/binary-all/Packages.gz
+ ec88e171693a9fa1548ecaf942cf2ccb7b76f34f0903a9543130baf7b2912eaa             2019 main/binary-all/Packages.gz
  57bdc86af2c8b21f7d29584f6e27819e6188fda128cc4b2dc72b010200b6598e            12071 main/binary-amd64/Packages
- 72039f49e0def26e2f4a70ab94741d7a1137a5e20537018a927fd074c6f3921a             3228 main/binary-amd64/Packages.gz
+ dc5e8a3225db97d20863796a6d4a9a774e5660903586d8029e805e9b8316d210             3228 main/binary-amd64/Packages.gz
  fc42a99bc2c3187071c5157b775ea07e7d664b7109bbcac3ec3aa833fec1b03d             7758 main/binary-i386/Packages
- 76bd118a4095dbdd0a85eeaf455470ef48585d0958f03094c3b1db98812fd740             2019 main/binary-i386/Packages.gz
+ 9514d1d127776b07bd3a75b0ba76b6b186b35268b6aaa73add57fbe763ab560b             2019 main/binary-i386/Packages.gz
 SHA512:
- cea3d5e4e42271b75083b67e6101c0e9da80f12c97904228f71e8eff01a61d21a6b1d4a129497c0f0651b996a43786d305bac1a6b8664d4ba108b0eb535f9840               52 Release
+ e2a04fcd2ce950c18f8f2e7a836b46f5e3654830bdaa18306be26a475d73d9c252d7a7eb6d771e26bd1b5630caa2c95ab2d3c5bf179a39bc55a2ab41a05fce36               52 Release
  d892c814f8b62317b80351dcfa5eb7d8e400ad429a3dc1ad048bf00cd0c49dc59de738cc52a3ae25bc43d73866c002af629fd8d8c39834188be14ea485537518             7758 main/binary-all/Packages
- eb161079db57f6084b8ed04186f6a54524318c1b46a34d944b68f6829960a99aae4256429821b0561fc4f89234ae7e68039d5947a1976131f13332502309b6a0             2019 main/binary-all/Packages.gz
+ 87cbf4b8598fb798e003d168f11ad13914fb687160859ac912807fda2e8d8ac8db91d57fb362f8dda93b0faa864d256ce4f5be2dc40f483daac75d665b48b394             2019 main/binary-all/Packages.gz
  14386ad78b8f749ba4b765cd0e1a73ff10acdf93220df754a27768d4ce9561133ee71187c96bc9cda0598eef78e0778cc977da4839bbefe5085cba0a6a705bec            12071 main/binary-amd64/Packages
- b31a24f45584d292d78c2f9e71c5f0f847b3225008bf3b3e2e215cf5ad917771f5bdae5326fec6949386caa59e9c76b30336ffd8b91d2858937b01fb53115ddb             3228 main/binary-amd64/Packages.gz
+ 9b43ad94783fabe64f825aa00dfa56c3f7a1cbc134dfc0dc326b95a531eabbaa3fd606413b6e7e45642114e1be0685f4a5a422b6861f5962d165a16f74d287c7             3228 main/binary-amd64/Packages.gz
  d892c814f8b62317b80351dcfa5eb7d8e400ad429a3dc1ad048bf00cd0c49dc59de738cc52a3ae25bc43d73866c002af629fd8d8c39834188be14ea485537518             7758 main/binary-i386/Packages
- 6f7bc5fe09acaec20c60d8832e661e5f07c0e265fe23addab8b2f185f008367a17c9f6f1d875e570a6dac0b067a6949b34e5b77e840447244593315b6691ec96             2019 main/binary-i386/Packages.gz
+ d94c639f15b5fd8201dd0255470dafcc6addb0759f12dd69a5a94a369c5f7aa60118a48227b6f425f334c4e565d97b93376a6ee5c28dd597cbb9608f40bc1ffe             2019 main/binary-i386/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQHFBAEBCgAvFiEE9k1p8BsrCgJDMJZ4C/q5jmGrVOoFAmsWz7ARHGRldm9wc0Bh
-ZGhvYy5pbmMACgkQC/q5jmGrVOqSugv9H+o9wH3D6pG+CEXD+ZgGU0yQDoGaxtXl
-fz8b2Kduk/xkIdYqzPT1M8uzoBFv00ew1fyxBnlWURSXcxtwBkGPnHlaPjyQojf3
-n6TpGs9lzpmyAPVO8x7yGtQRn89Q+N6L95v+17NrPtiGx+DIcdRvf8OzleCANn9/
-CkxTZjzYM+O6M/QdUGbE2OJe0C938KZMuWHdWEf5z1N0PySbQcBtOQBydjAi5hGG
-y0lkx5RSINCcixx8ufTJ6PUMRqECuNwohwlUevn9S4zdvOnOR4QcHt/mcg/EZkfz
-6Uk0jW3kth5iLujN5lsyhgWIioYbDzzGbVNagF9/xyPsfSEzaoBAdZTWvqwuaNqt
-s5nV4w24BsktHNu26B6TC3XyixUwJayxrKpthdFfDpjWi/TArN4kKMK7sr1xeRRQ
-ee2jC74ofsUE+42j3DIk9j1xp1NY4j3/Zrst0fnLY7pcl5EwLeMiITMbTN4b9xv4
-Bg8/4hL92tveG1HQl5wReFFAGYYzur19
-=laB6
+iQHFBAEBCgAvFiEE9k1p8BsrCgJDMJZ4C/q5jmGrVOoFAmsWz94RHGRldm9wc0Bh
+ZGhvYy5pbmMACgkQC/q5jmGrVOrWHwwApADjsmSndYC74NdcP3k4e7/WgkdqfzDT
+y7S5hAf/OAoTDZ2Xc+DuLwLcEcWH+tiPhXRwFb87scta35/2LgqVTxRPij5skw5+
+8uUrUFbQdU7uzwugou59F0nfIalauqNs7oElBaZZ3nU8Ll9Nc8sD1gJhg4NL9EPi
+7E7rlIYuUcoRB5OUinHCfZ/OBMpfeJND4yGQBGfWQ3jHslKKC8ev3ja1nDp6BuYs
+Ye04Sl3T6Vd5VceppkpDIkpt6hGIIdUMJryUkVSpGAkynBYTcI5KKU0IV1j2Aoqt
+Dpz9QB3L2eLVTgWIcgPUslYHWuidfF/Au0udz2yjjlVxvwzfy1f2v8QiB1ZmPwjv
+dnbWyiPY583xorocV9cD6P5yC2jbx3sUTabHHm/t03ub96V8k3ymWcLX0nDRbdjk
+GI7TdkWClAUBP5wiIAEDlZqGP+IHX9ERIgWwU1hahgVL1M//sk7eYG1Uk6aNee+f
+tPSj0VL+uPrheeD08cV5yeTFwm206Jo2
+=790q
 -----END PGP SIGNATURE-----
