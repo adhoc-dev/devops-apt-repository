@@ -1,34 +1,34 @@
-Date: Thu, 03 Dec 2026 16:40:33 +0000
+Date: Mon, 07 Dec 2026 11:26:08 +0000
 Suite: stable
 MD5Sum:
- 42470d760b04ee2b094f9e36416bed46               52 Release
- 9eb1e0395ac1e8c3f55a7e961eb5eb1c             7743 main/binary-all/Packages
- e0ea40b40ed4a0df9d01b17b5bf22c0e             2022 main/binary-all/Packages.gz
- c921242a091278afab964834e638fbf2            12056 main/binary-amd64/Packages
- ebb8260d64f5b000b679ad951301f7dd             3226 main/binary-amd64/Packages.gz
- 9eb1e0395ac1e8c3f55a7e961eb5eb1c             7743 main/binary-i386/Packages
- 550d9fd336cc7bb7ce2b98d03275403c             2022 main/binary-i386/Packages.gz
+ 4bb3211aa34e2543fcb329b9e6748add               52 Release
+ c5f4226651225b06467b7284723b14d3             7758 main/binary-all/Packages
+ a683e347f9eea3d1e7b1e34dcc65485a             2020 main/binary-all/Packages.gz
+ 95d8c06dcab41e206ba19c9466aa5ff2            12071 main/binary-amd64/Packages
+ 7be5e72625f182c88388469556756888             3225 main/binary-amd64/Packages.gz
+ c5f4226651225b06467b7284723b14d3             7758 main/binary-i386/Packages
+ 40f87977b478d820713cd3838b79147d             2020 main/binary-i386/Packages.gz
 SHA1:
- 775bdb9be830830771a6aa20fbeabd0d58f5233e               52 Release
- 5cb0aa96cf433cd3debfd571c00016552c0ff3a8             7743 main/binary-all/Packages
- d7ca206ee8e4891f51eb7c92d0ed4f836ba63664             2022 main/binary-all/Packages.gz
- b45ecad2bd362d47b80601bb86164b6b3b217b68            12056 main/binary-amd64/Packages
- 99f55cc6c06dca96e1ccb3f35b01789fcd72244b             3226 main/binary-amd64/Packages.gz
- 5cb0aa96cf433cd3debfd571c00016552c0ff3a8             7743 main/binary-i386/Packages
- 2e5c89026487774975a4c0b591899f7e61657275             2022 main/binary-i386/Packages.gz
+ b3090fb46efe8dd9165a8154573777dd564eca57               52 Release
+ 5f3a5619d8e03aaf60e34a31fdf2405bfc2506b3             7758 main/binary-all/Packages
+ 6a21cc6e2873fc9f110d19999e7c19ff9d13f9d2             2020 main/binary-all/Packages.gz
+ 635d5fd9f97298f75db69ba600341f04fbdaba73            12071 main/binary-amd64/Packages
+ 468e9bdd5a4ad8e67935b776d335dd4d83495672             3225 main/binary-amd64/Packages.gz
+ 5f3a5619d8e03aaf60e34a31fdf2405bfc2506b3             7758 main/binary-i386/Packages
+ 4db06f3020da7253627967b587bb162ac1879489             2020 main/binary-i386/Packages.gz
 SHA256:
- 20c97052a7047443364de9cdaf168f7e91b4d1bdc0153a8d7ac9a395fbc8878b               52 Release
- 09b8a5f1068c139fe39059cac984f7d58aebbfbb64bfca8cead759c06d94d4f9             7743 main/binary-all/Packages
- 1258eb243198f423e25141f4d2a3550775ed1f6f2eefb2b3d736458896f17ad5             2022 main/binary-all/Packages.gz
- d8cc8ddf1027cc3092e9305da6f6d61279ac185ea0d5dbc2e064718b7ac85bd0            12056 main/binary-amd64/Packages
- 5b8fd70d92180d1db98be85b38cebf82650ac228742aeb254f67e159ab231f25             3226 main/binary-amd64/Packages.gz
- 09b8a5f1068c139fe39059cac984f7d58aebbfbb64bfca8cead759c06d94d4f9             7743 main/binary-i386/Packages
- 91d60c615806c25418eea26816889224ef6cd89b5d15614446c785b4e577eb0b             2022 main/binary-i386/Packages.gz
+ b2cb42cedd10e9eceb156d61f50bde62f3e44e283c9c9b3144911c55ca8f7c6f               52 Release
+ 5b1e4c76b8799fd5295f4b17c29e7c7e5fdaa05a84f48e402fdb6a364e571c3c             7758 main/binary-all/Packages
+ b48cfc196acbf9c13c6ce7f7b141cdabffab80030218b17e0e9e9fa7146e0872             2020 main/binary-all/Packages.gz
+ 3077e634ed1292da8f50243a59ba215048a0eccdd780e648a415c8c911567085            12071 main/binary-amd64/Packages
+ ed4ea092c1d2310ea0310d6cfacf5f1492299ea76c8d99a2fa6e1836885a0a42             3225 main/binary-amd64/Packages.gz
+ 5b1e4c76b8799fd5295f4b17c29e7c7e5fdaa05a84f48e402fdb6a364e571c3c             7758 main/binary-i386/Packages
+ e62ccc3a880e553f45df72498dc77dc92b94e5ff456b0c33857fddbfc06e1f99             2020 main/binary-i386/Packages.gz
 SHA512:
- 64c6a9ea65ca0d0da77102801dca4341f8a24806c8f42acb9f0afb00dc66d16bead4f8fc20b8e0c2fb9f0be5e7876d2a876f3b1dffabb247a760e342fa0be67a               52 Release
- 0c44b940100b625709eda0ba1ec8371d6fd2c012499aaa23b3d42d06103a76f7d55449d1bb965112d836f2f4245d7c6b811c432377a016cddbb859430e73dc21             7743 main/binary-all/Packages
- b16d2e9a2220a881f70b31a3f49246d85338c742bbef6eb3b055f2afa69e04a234fb39ac219a5e2b0622f0f61380b2c4917ea3edbbbc050eb12e822a96fec22c             2022 main/binary-all/Packages.gz
- 4f5dcda1395ba912f9f8dba2210d11c5d873326a8cd9cf0814ab53884db05cb63daee7a1ef557f32e8f143cca1275ce78ba05aa581f30f01f8717b62469e9f24            12056 main/binary-amd64/Packages
- 466d0ad0a83a9f623cd77b6f44aa6ea7f4263243c7309ad42fd544359993d4f9257990c1823a79917cfc21230e8f575b5b6c762765190ef520426d7d2c380810             3226 main/binary-amd64/Packages.gz
- 0c44b940100b625709eda0ba1ec8371d6fd2c012499aaa23b3d42d06103a76f7d55449d1bb965112d836f2f4245d7c6b811c432377a016cddbb859430e73dc21             7743 main/binary-i386/Packages
- 72b079ed1311d32c5db5708d7b95bae052b93ad3531775b38a2995501651f3be8e526a6dde8a516d156efe7861af7a3ac37565b3b89b695bebb6084590f0b263             2022 main/binary-i386/Packages.gz
+ 5b25aa493f98250aff83f5469078997e61d75ca48a547c8348d4a047b51c4d815928e5b802a0b410b5a2fd16d07eb1722bc9e04bb469744f11bebaba57167109               52 Release
+ 1c7ef3ef7e83fc8aa2aa3df5e02369f9157c5e09c5fcb9aac312f67becd5a9754c5f2bff417d8174cd0431c8de0088e0345547ec0df281d5c1e5dc48d5a7e6b5             7758 main/binary-all/Packages
+ 323a5e97f538d344a3ba8b7c9ca4410e522eb0f2f910d62a1216394c811b8b9325ee54508d748e502ad4a2936dbe8262fccbaa53fe8b77911e9c1b3c2aabf8e4             2020 main/binary-all/Packages.gz
+ ccd34ceca5bed305a1f60a8da41ff21277b1f8933522c2bfd76f78c2384d8540ce55f92d5e340eb63d2efb17cecf27ea4461ef46c8ebad511b3514a012cefc33            12071 main/binary-amd64/Packages
+ 3eefc548fb16e916f87c96b26f5c2fa7edf55d4e2a06d45e4d8b6b1000b0ce179ae4bbe76a7267d4fb9a918f81acde4d378d8064e10ce9ef8badebfde6930814             3225 main/binary-amd64/Packages.gz
+ 1c7ef3ef7e83fc8aa2aa3df5e02369f9157c5e09c5fcb9aac312f67becd5a9754c5f2bff417d8174cd0431c8de0088e0345547ec0df281d5c1e5dc48d5a7e6b5             7758 main/binary-i386/Packages
+ 3cbb91eea25a6d42d8a939d5a39b45cdb2ecacc5d3425bd28ccd6918569bef0643e94b9cacaf555dc57a4de111c5a3afc4bbddbc72f66f57ede4940fb30a0a99             2020 main/binary-i386/Packages.gz
