@@ -1,20 +1,4 @@
 Package: adhoccli
-Version: 0.3.0
-Architecture: all
-Maintainer: Devops Team <devops@adhoc.inc>
-Installed-Size: 200
-Depends: bash, jq, python3 (>= 3.10)
-Suggests: devcli (>= 0.1.0)
-Filename: pool/adhoccli_0.3.0_all.deb
-Size: 25748
-MD5sum: 26d09f7424ee0a78ebeccd18c1708992
-SHA1: d66043d4ae5e49349677b5d9b63ef7683586f653
-SHA256: ead1c92d7d5432422515b6dbf7b837bdfff0ad10bc7037646b48d995995f4583
-Homepage: https://www.adhoc.inc
-Description: Automagic CLI for adhoc teamates.
- This release includes a set of scripts and tools to simplify the workflow.
-
-Package: adhoccli
 Version: 0.4.0
 Architecture: all
 Maintainer: Devops Team <devops@adhoc.inc>
@@ -58,6 +42,22 @@ Size: 27280
 MD5sum: 8f43a1a8d6f490fad4cb35c0e7dc0214
 SHA1: 33fe17b7737ef3d7a6ad546b3c4d873d27a606f8
 SHA256: 8ef410332a1f8bb6840bf8f2f5512b754a54e9ef066396ec8da4d763978f9143
+Homepage: https://www.adhoc.inc
+Description: Automagic CLI for adhoc teamates.
+ This release includes a set of scripts and tools to simplify the workflow.
+
+Package: adhoccli
+Version: 0.4.3
+Architecture: all
+Maintainer: Devops Team <devops@adhoc.inc>
+Installed-Size: 200
+Depends: bash, jq, python3 (>= 3.10)
+Suggests: devcli (>= 0.1.0)
+Filename: pool/adhoccli_0.4.3_all.deb
+Size: 27784
+MD5sum: b8a33d4e939d0e8f680c4cf987d40a0c
+SHA1: 18e7c87cf5c2bf5c94140a1a7a9648cba1f43aca
+SHA256: bbbd251c821973d6b67ec771c3db7bca85e2b90bb737c96a3062e2c256ac172e
 Homepage: https://www.adhoc.inc
 Description: Automagic CLI for adhoc teamates.
  This release includes a set of scripts and tools to simplify the workflow.
