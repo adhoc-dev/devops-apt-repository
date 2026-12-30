@@ -131,23 +131,6 @@ Description: Automagic CLI (r2) para la infraestructura cloud de Adhoc.
  odooJsonLogFmt para formatear los logs JSON de Odoo.
 
 Package: fleet-health
-Version: 0.1.21
-Architecture: all
-Maintainer: Devops Team <devops@adhoc.inc>
-Installed-Size: 100
-Depends: python3 (>= 3.10)
-Filename: pool/fleet-health_0.1.21_all.deb
-Size: 28484
-MD5sum: 2cfd77c45f62f53dab52e6b0181560ba
-SHA1: 4a4a10de814edc6d88df03c2eb4debb33434ee33
-SHA256: d162232f1db387f2c5bae5cdb41ab5c5540b99562a237fdbc82d27b49b22a05d
-Homepage: https://www.adhoc.inc
-Description: Fleet Health Daemon — reporta el estado de la notebook a Odoo.
- Servicio de sistema que se enrola contra Odoo, pide y ejecuta jobs
- (mantenimiento preventivo, chequeos de salud como disco lleno) y
- reporta el resultado.
-
-Package: fleet-health
 Version: 0.1.22
 Architecture: all
 Maintainer: Devops Team <devops@adhoc.inc>
@@ -194,6 +177,24 @@ Size: 32318
 MD5sum: 09a6196ebcd5955de0474a455991df39
 SHA1: e8e5ad80b1713d65f5cd4bb783687a0f3cd8bf1d
 SHA256: 87821eada61214c8188ca498f1bd390104b0bde67ec4c04e9da3a5e3253817dd
+Homepage: https://www.adhoc.inc
+Description: Fleet Health Daemon — reporta el estado de la notebook a Odoo.
+ Servicio de sistema que se enrola contra Odoo, pide y ejecuta jobs
+ (mantenimiento preventivo, chequeos de salud como disco lleno) y
+ reporta el resultado.
+
+Package: fleet-health
+Version: 0.1.25
+Architecture: all
+Maintainer: Devops Team <devops@adhoc.inc>
+Installed-Size: 100
+Depends: python3 (>= 3.10)
+Suggests: zenity
+Filename: pool/fleet-health_0.1.25_all.deb
+Size: 33464
+MD5sum: 1ece54a1cbf3e2dccc3cc1e0de50e7d0
+SHA1: 4c85d94f1d978dfed9312f2ed04c98a918ea0f9f
+SHA256: bfa695a5051bda58aeeca15560d41c91185cb896af493f3a1c5acebde89cdc22
 Homepage: https://www.adhoc.inc
 Description: Fleet Health Daemon — reporta el estado de la notebook a Odoo.
  Servicio de sistema que se enrola contra Odoo, pide y ejecuta jobs
